@@ -1,3 +1,5 @@
+config-version = 2
+
 after-login-command = []
 
 after-startup-command = []
@@ -16,6 +18,8 @@ default-root-container-orientation = 'auto'
 key-mapping.preset = 'qwerty'
 
 on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
+
+persistent-workspaces = ['1', '2', '3', 'B', 'D', 'E', 'M', 'S', 'Z']
 
 [gaps]
 inner.horizontal = 0
