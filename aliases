@@ -3,7 +3,8 @@ alias dk="docker"
 alias dkc="docker compose"
 alias dkcrr="docker compose run --rm"
 
-# cli
+# terminal
 alias vim="nvim"
 alias cat="bat --paging=never"
 alias ls="eza"
+alias reload="source ~/.zshrc"
